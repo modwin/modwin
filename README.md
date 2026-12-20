@@ -1,6 +1,6 @@
 # Björn Moderatho Winther `modwin`)
 
-Software engineering student in Stockholm concluding a BSc in Computer Science at Stockholm University alongside vocational training in Fullstack C# .NET & AI at Lexicon AB. Prior to studies, I spent several years in operational and production roles in a small manufacturing company.
+Computer Science student in Stockholm alongside vocational training in Fullstack C# .NET & AI at Lexicon AB. Prior to studies, I spent several years in operational and production roles in a small manufacturing company.
 
 Most of my work centers on backend services, relational databases, containerized CI/CD, and practical ML/LLM evaluation, often building systems from scratch to understand how each part of a system behaves.
 

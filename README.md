@@ -16,4 +16,4 @@ Most of my work centers on backend services, relational databases, containerized
 
 - LinkedIn: [linkedin.com/in/bjornmw](https://linkedin.com/in/bjornmw)
 - Live app: [kanbandev.app](https://kanbandev.app)
-- Contact: `bjorn.mwinther@gmail.com`
+- Contact: [`bjorn.mwinther@gmail.com`](mailto:bjorn.mwinther@gmail.com)

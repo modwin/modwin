@@ -11,7 +11,7 @@ Most of my work centers on backend services, relational databases, containerized
 - **[dqn-midas](https://github.com/modwin/dqn-midas)** — End-to-end Python/PyTorch data and backtesting pipeline from my BSc thesis [(DiVA: `diva2:2066276`)](https://su.diva-portal.org/smash/record.jsf?pid=diva2%3A2066276&dswid=-6716).
 - **[agent-eval-framework](https://github.com/modwin/agent-eval-framework)** *(in progress)* — Python benchmarking harness for checking LLM bias, leakage, and token cost.
 - **[modwin-engine](https://github.com/modwin/modwin-engine)** — Modular 2D engine and runtime editor in C++17 (SDL3, Dear ImGui, CMake/CTest).
-- 
+
 ## Links
 
 - LinkedIn: [linkedin.com/in/bjornmw](https://linkedin.com/in/bjornmw)

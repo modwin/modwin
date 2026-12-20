@@ -1,4 +1,4 @@
-# Björn Moderatho Winther `modwin`)
+# Björn Moderatho Winther - `modwin`
 
 Computer Science student in Stockholm alongside vocational training in Fullstack C# .NET & AI at Lexicon AB. Prior to studies, I spent several years in operational and production roles in a small manufacturing company.
 
